@@ -1,0 +1,61 @@
+[2026-05-24 05:48:41]
+
+Bandwidth: DOWN=0Kbps UP=0Kbps
+Active connections: 14
+Top 5 IPs:
+     12 192.168.176.79
+      1 192.168.176.79%wlo1
+---------------------
+[2026-05-24 05:48:46]
+
+Bandwidth: DOWN=0Kbps UP=0Kbps
+Active connections: 14
+Top 5 IPs:
+     12 192.168.176.79
+      1 192.168.176.79%wlo1
+---------------------
+[2026-05-24 05:48:51]
+
+Bandwidth: DOWN=0Kbps UP=0Kbps
+Active connections: 14
+Top 5 IPs:
+     12 192.168.176.79
+      1 192.168.176.79%wlo1
+---------------------
+[2026-05-24 05:48:56]
+
+Bandwidth: DOWN=0Kbps UP=0Kbps
+Active connections: 20
+Top 5 IPs:
+     13 192.168.176.79
+      3 [2a02
+      2 127.0.0.1
+      1 192.168.176.79%wlo1
+---------------------
+[2026-05-24 05:49:01]
+
+Bandwidth: DOWN=0Kbps UP=0Kbps
+Active connections: 22
+Top 5 IPs:
+     15 192.168.176.79
+      5 [2a02
+      1 192.168.176.79%wlo1
+---------------------
+[2026-05-24 05:49:06]
+
+Bandwidth: DOWN=0Kbps UP=0Kbps
+Active connections: 21
+Top 5 IPs:
+     14 192.168.176.79
+      5 [2a02
+      1 192.168.176.79%wlo1
+---------------------
+[2026-05-24 05:49:11]
+
+Bandwidth: DOWN=0Kbps UP=0Kbps
+Active connections: 21
+Top 5 IPs:
+     14 192.168.176.79
+      5 [2a02
+      1 192.168.176.79%wlo1
+---------------------

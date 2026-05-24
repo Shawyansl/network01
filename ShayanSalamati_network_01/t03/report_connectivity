@@ -1,0 +1,22 @@
+PING 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+
+--- 8.8.8.8 ping statistics ---
+5 packets transmitted, 0 received, 100% packet loss, time 4103ms
+
+
+PING googlr.com
+PING google.com (2001:4860:4802:32::78) 56 data bytes
+
+--- google.com ping statistics ---
+5 packets transmitted, 0 received, 100% packet loss, time 4090ms
+
+
+Dns resolution github.com
+Server:		127.0.0.53
+Address:	127.0.0.53#53
+
+Non-authoritative answer:
+Name:	github.com
+Address: 140.82.121.4
+

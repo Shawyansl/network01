@@ -1,0 +1,237 @@
+Connection Status:
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / X25519 / id-ecPublicKey
+*  expire date: Jul 30 15:51:35 2026 GMT
+*  SSL certificate verify ok.
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+* old SSL session ID is stale, removing
+< expires: Sun, 21 Jun 2026 14:48:35 GMT
+expires: Sun, 21 Jun 2026 14:48:35 GMT
+
+SSL Certificate Chain:
+CONNECTED(00000003)
+---
+Certificate chain
+ 0 s:CN = *.google.com
+   i:C = US, O = Google Trust Services, CN = WE2
+   a:PKEY: id-ecPublicKey, 256 (bit); sigalg: ecdsa-with-SHA256
+   v:NotBefore: May  7 15:51:36 2026 GMT; NotAfter: Jul 30 15:51:35 2026 GMT
+-----BEGIN CERTIFICATE-----
+MIIHsjCCB1igAwIBAgIQOCrq9aXSrIIKWUgvsOXFzDAKBggqhkjOPQQDAjA7MQsw
+CQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNlcnZpY2VzMQwwCgYD
+VQQDEwNXRTIwHhcNMjYwNTA3MTU1MTM2WhcNMjYwNzMwMTU1MTM1WjAXMRUwEwYD
+VQQDDAwqLmdvb2dsZS5jb20wWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASCA1J9
+9G4H9RTgoizXeIlfY8jUBSZY7DqqP5Op4dW7wNEWU838ansTRQ1r4vZs1OflT+I1
+5iGY6eKvSD/Eroxno4IGYDCCBlwwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoG
+CCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFJKhsrZfJZa0t1ORJTgP
+UjhuJ29oMB8GA1UdIwQYMBaAFHW+xHeuifZEN33PsWgfHRrr3DRZMFgGCCsGAQUF
+BwEBBEwwSjAhBggrBgEFBQcwAYYVaHR0cDovL28ucGtpLmdvb2cvd2UyMCUGCCsG
+AQUFBzAChhlodHRwOi8vaS5wa2kuZ29vZy93ZTIuY3J0MIIEOAYDVR0RBIIELzCC
+BCuCDCouZ29vZ2xlLmNvbYIWKi5hcHBlbmdpbmUuZ29vZ2xlLmNvbYIJKi5iZG4u
+ZGV2ghUqLm9yaWdpbi10ZXN0LmJkbi5kZXaCEiouY2xvdWQuZ29vZ2xlLmNvbYIY
+Ki5jcm93ZHNvdXJjZS5nb29nbGUuY29tghgqLmRhdGFjb21wdXRlLmdvb2dsZS5j
+b22CCyouZ29vZ2xlLmNhggsqLmdvb2dsZS5jbIIOKi5nb29nbGUuY28uaW6CDiou
+Z29vZ2xlLmNvLmpwgg4qLmdvb2dsZS5jby51a4IPKi5nb29nbGUuY29tLmFygg8q
+Lmdvb2dsZS5jb20uYXWCDyouZ29vZ2xlLmNvbS5icoIPKi5nb29nbGUuY29tLmNv
+gg8qLmdvb2dsZS5jb20ubXiCDyouZ29vZ2xlLmNvbS50coIPKi5nb29nbGUuY29t
+LnZuggsqLmdvb2dsZS5kZYILKi5nb29nbGUuZXOCCyouZ29vZ2xlLmZyggsqLmdv
+b2dsZS5odYILKi5nb29nbGUuaXSCCyouZ29vZ2xlLm5sggsqLmdvb2dsZS5wbIIL
+Ki5nb29nbGUucHSCGSouZ2VtaW5pLmNsb3VkLmdvb2dsZS5jb22CDSouZ3N0YXRp
+Yy5jb22CFCoubWV0cmljLmdzdGF0aWMuY29tggoqLmd2dDEuY29tghEqLmdjcGNk
+bi5ndnQxLmNvbYIKKi5ndnQyLmNvbYIOKi5nY3AuZ3Z0Mi5jb22CECoudXJsLmdv
+b2dsZS5jb22CFioueW91dHViZS1ub2Nvb2tpZS5jb22CCyoueXRpbWcuY29tggph
+aS5hbmRyb2lkggthbmRyb2lkLmNvbYINKi5hbmRyb2lkLmNvbYITKi5mbGFzaC5h
+bmRyb2lkLmNvbYIEZy5jb4IGKi5nLmNvggZnb28uZ2yCCnd3dy5nb28uZ2yCFGdv
+b2dsZS1hbmFseXRpY3MuY29tghYqLmdvb2dsZS1hbmFseXRpY3MuY29tggpnb29n
+bGUuY29tghJnb29nbGVjb21tZXJjZS5jb22CFCouZ29vZ2xlY29tbWVyY2UuY29t
+ggp1cmNoaW4uY29tggwqLnVyY2hpbi5jb22CCHlvdXR1LmJlggt5b3V0dWJlLmNv
+bYINKi55b3V0dWJlLmNvbYIRbXVzaWMueW91dHViZS5jb22CEyoubXVzaWMueW91
+dHViZS5jb22CFHlvdXR1YmVlZHVjYXRpb24uY29tghYqLnlvdXR1YmVlZHVjYXRp
+b24uY29tgg95b3V0dWJla2lkcy5jb22CESoueW91dHViZWtpZHMuY29tggV5dC5i
+ZYIHKi55dC5iZYIaYW5kcm9pZC5jbGllbnRzLmdvb2dsZS5jb22CFSouYWlzdHVk
+aW8uZ29vZ2xlLmNvbTATBgNVHSAEDDAKMAgGBmeBDAECATA2BgNVHR8ELzAtMCug
+KaAnhiVodHRwOi8vYy5wa2kuZ29vZy93ZTIveUs1blBodEhLUXMuY3JsMIIBAgYK
+KwYBBAHWeQIEAgSB8wSB8ADuAHUA1219ENGn9XfCx+lf1wC/+YLJM1pl4dCzAXMX
+wMjFaXcAAAGeA1oy0wAABAMARjBEAiAfbO+LnkGEF7xgGLd/wegS2x6PvDmliy4S
+Lj/SE14t4gIgNmYzTRjqTSLLptM02dPswq9E5cDvVvyLF7HSyI43XhQAdQDLOPcV
+iXyEoURfW8Hd+8lu8ppZzUcKaQWFsMsUwxRY5wAAAZ4DWjMAAAAEAwBGMEQCIHF9
+iN88QOBsVdLHKowRBhr9Pi8//AHrOu6zknDl0QCwAiAr6US49w9NpQsyXGMWS4mu
+vWfR/z6a4OgVZNZYawGnPjAKBggqhkjOPQQDAgNIADBFAiEA7JkZ7P6ERPji3bnb
+dKLejHt5ndC41SKzinzabnXqKzACICT92Q7V4JhVkI9C87qRyP0sN5X2aWVy9tTe
+rk9JWYFC
+-----END CERTIFICATE-----
+ 1 s:C = US, O = Google Trust Services, CN = WE2
+   i:C = US, O = Google Trust Services LLC, CN = GTS Root R4
+   a:PKEY: id-ecPublicKey, 256 (bit); sigalg: ecdsa-with-SHA384
+   v:NotBefore: Dec 13 09:00:00 2023 GMT; NotAfter: Feb 20 14:00:00 2029 GMT
+-----BEGIN CERTIFICATE-----
+MIICnjCCAiWgAwIBAgIQf/Mta0CdFdWWWwWHOnxy4DAKBggqhkjOPQQDAzBHMQsw
+CQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEU
+MBIGA1UEAxMLR1RTIFJvb3QgUjQwHhcNMjMxMjEzMDkwMDAwWhcNMjkwMjIwMTQw
+MDAwWjA7MQswCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNlcnZp
+Y2VzMQwwCgYDVQQDEwNXRTIwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAQ1fh/y
+FO2QfeGeKjRDhsHVlugncN+eBMupyoZ5CwhNRorCdKS72b/u/SPXOPNL71QX4b7n
+ylUlqAwwrC1dTqFRo4H+MIH7MA4GA1UdDwEB/wQEAwIBhjAdBgNVHSUEFjAUBggr
+BgEFBQcDAQYIKwYBBQUHAwIwEgYDVR0TAQH/BAgwBgEB/wIBADAdBgNVHQ4EFgQU
+db7Ed66J9kQ3fc+xaB8dGuvcNFkwHwYDVR0jBBgwFoAUgEzW63T/STaj1dj8tT7F
+avCUHYwwNAYIKwYBBQUHAQEEKDAmMCQGCCsGAQUFBzAChhhodHRwOi8vaS5wa2ku
+Z29vZy9yNC5jcnQwKwYDVR0fBCQwIjAgoB6gHIYaaHR0cDovL2MucGtpLmdvb2cv
+ci9yNC5jcmwwEwYDVR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwMDZwAwZAIw
+C724NlXINaPS2X05c9P394K4CdGBb+VkRdveqsAORRKPrJPoH2DsLn5ELCKUkeys
+AjAv3wyQdkwtaWHVT/2YmBiE2zTqmOybzYhi/9Jl5TNqmgztI0k4L1G/kdASosk4
+ONo=
+-----END CERTIFICATE-----
+ 2 s:C = US, O = Google Trust Services LLC, CN = GTS Root R4
+   i:C = BE, O = GlobalSign nv-sa, OU = Root CA, CN = GlobalSign Root CA
+   a:PKEY: id-ecPublicKey, 384 (bit); sigalg: RSA-SHA256
+   v:NotBefore: Nov 15 03:43:21 2023 GMT; NotAfter: Jan 28 00:00:42 2028 GMT
+-----BEGIN CERTIFICATE-----
+MIIDejCCAmKgAwIBAgIQf+UwvzMTQ77dghYQST2KGzANBgkqhkiG9w0BAQsFADBX
+MQswCQYDVQQGEwJCRTEZMBcGA1UEChMQR2xvYmFsU2lnbiBudi1zYTEQMA4GA1UE
+CxMHUm9vdCBDQTEbMBkGA1UEAxMSR2xvYmFsU2lnbiBSb290IENBMB4XDTIzMTEx
+NTAzNDMyMVoXDTI4MDEyODAwMDA0MlowRzELMAkGA1UEBhMCVVMxIjAgBgNVBAoT
+GUdvb2dsZSBUcnVzdCBTZXJ2aWNlcyBMTEMxFDASBgNVBAMTC0dUUyBSb290IFI0
+MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAE83Rzp2iLYK5DuDXFgTB7S0md+8Fhzube
+Rr1r1WEYNa5A3XP3iZEwWus87oV8okB2O6nGuEfYKueSkWpz6bFyOZ8pn6KY019e
+WIZlD6GEZQbR3IvJx3PIjGov5cSr0R2Ko4H/MIH8MA4GA1UdDwEB/wQEAwIBhjAd
+BgNVHSUEFjAUBggrBgEFBQcDAQYIKwYBBQUHAwIwDwYDVR0TAQH/BAUwAwEB/zAd
+BgNVHQ4EFgQUgEzW63T/STaj1dj8tT7FavCUHYwwHwYDVR0jBBgwFoAUYHtmGkUN
+l8qJUC99BM00qP/8/UswNgYIKwYBBQUHAQEEKjAoMCYGCCsGAQUFBzAChhpodHRw
+Oi8vaS5wa2kuZ29vZy9nc3IxLmNydDAtBgNVHR8EJjAkMCKgIKAehhxodHRwOi8v
+Yy5wa2kuZ29vZy9yL2dzcjEuY3JsMBMGA1UdIAQMMAowCAYGZ4EMAQIBMA0GCSqG
+SIb3DQEBCwUAA4IBAQAYQrsPBtYDh5bjP2OBDwmkoWhIDDkic574y04tfzHpn+cJ
+odI2D4SseesQ6bDrarZ7C30ddLibZatoKiws3UL9xnELz4ct92vID24FfVbiI1hY
++SW6FoVHkNeWIP0GCbaM4C6uVdF5dTUsMVs/ZbzNnIdCp5Gxmx5ejvEau8otR/Cs
+kGN+hr/W5GvT1tMBjgWKZ1i4//emhA1JG1BbPzoLJQvyEotc03lXjTaCzv8mEbep
+8RqZ7a2CPsgRbuvTPBwcOMBBmuFeU88+FSBX6+7iP0il8b4Z0QFqIwwMHfs/L6K1
+vepuoxtGzi4CZ68zJpiq1UvSqTbFJjtbD4seiMHl
+-----END CERTIFICATE-----
+---
+Server certificate
+subject=CN = *.google.com
+issuer=C = US, O = Google Trust Services, CN = WE2
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: ECDSA
+Server Temp Key: X25519, 253 bits
+---
+SSL handshake has read 3857 bytes and written 392 bytes
+Verification: OK
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Server public key is 256 bit
+Secure Renegotiation IS NOT supported
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 0 (ok)
+---
+HTTP/1.0 400 Bad Request
+Content-Type: text/html; charset=UTF-8
+Referrer-Policy: no-referrer
+Content-Length: 1555
+Date: Fri, 22 May 2026 14:48:39 GMT
+
+<!DOCTYPE html>
+<html lang=en>
+  <meta charset=utf-8>
+  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
+  <title>Error 400 (Bad Request)!!1</title>
+  <style>
+    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}
+  </style>
+  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>
+  <p><b>400.</b> <ins>That’s an error.</ins>
+  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.</ins>
+---
+Post-Handshake New Session Ticket arrived:
+SSL-Session:
+    Protocol  : TLSv1.3
+    Cipher    : TLS_AES_256_GCM_SHA384
+    Session-ID: 69F990E143C852210463786A4FE11B51D26947505B345A75BF306754653E6891
+    Session-ID-ctx: 
+    Resumption PSK: 5E32844B0B711591D82539DC523505AF43A49C538E9B5AE0AE23BDA8114556AAEB41D1BB1E74EE4C7849CD172A3C1A2D
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 172800 (seconds)
+    TLS session ticket:
+    0000 - 02 9b ba 0c 5a b5 e9 da-8f 01 e1 31 b9 c9 28 b9   ....Z......1..(.
+    0010 - a8 e4 b8 70 21 e4 f1 99-bf 16 a7 e1 e1 08 55 9a   ...p!.........U.
+    0020 - dd 5c 7f 2c d9 a1 b4 ff-c6 b0 d3 b7 9f 99 ee 0f   .\.,............
+    0030 - ed 06 79 73 75 3a 6b bb-f7 57 d0 e5 d1 bb 81 89   ..ysu:k..W......
+    0040 - fc 15 a2 0d 0f 6f 98 5b-81 e7 58 e0 c4 31 05 7a   .....o.[..X..1.z
+    0050 - e1 5d c7 d2 12 08 d2 ae-cf 57 17 14 86 e2 ad 10   .].......W......
+    0060 - b0 0c 4a 37 34 7d 8c b3-de e3 1c 96 0f c4 f3 21   ..J74}.........!
+    0070 - a9 ac d5 8b 5c b9 c4 42-ce 2e a5 0d af a3 15 2a   ....\..B.......*
+    0080 - 33 59 43 9a 29 d9 03 b7-4d 85 1b 5a 35 cf e6 f6   3YC.)...M..Z5...
+    0090 - d2 1e 66 69 cb bc 8b 76-7a 56 66 b1 ff 55 d2 be   ..fi...vzVf..U..
+    00a0 - 44 85 f3 48 ba f2 06 5a-db 4c 3c cc 19 32 72 e3   D..H...Z.L<..2r.
+    00b0 - 44 40 b3 cf 81 db b5 a5-a9 ca 7a b0 57 08 b3 ed   D@........z.W...
+    00c0 - 21 ac ef 49 1c 45 38 be-18 ff 87 60 33 3a 8d d2   !..I.E8....`3:..
+    00d0 - e9 aa 31 de a4 cb e5 63-a8 2f 99 99 a5 3f b1 44   ..1....c./...?.D
+    00e0 - 01 f9 68 b6 1a fa 55 38-0a b2 46 52 41 c5 ad e1   ..h...U8..FRA...
+    00f0 - 7d 02 84 9e 73                                    }...s
+
+    Start Time: 1779473918
+    Timeout   : 7200 (sec)
+    Verify return code: 0 (ok)
+    Extended master secret: no
+    Max Early Data: 14336
+---
+read R BLOCK
+---
+Post-Handshake New Session Ticket arrived:
+SSL-Session:
+    Protocol  : TLSv1.3
+    Cipher    : TLS_AES_256_GCM_SHA384
+    Session-ID: E402D253AF79B298EBCE1B36CFDF0D6B997D61EC7152719E4F87CEB26825B359
+    Session-ID-ctx: 
+    Resumption PSK: 82BA41AA5DC1053D6538C03391D5521014C98367B731BF12167870A738EBE39CB293C1D73BC265CD6E58A4155083A485
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 172800 (seconds)
+    TLS session ticket:
+    0000 - 02 9b ba 0c 5a b5 e9 da-8f 01 e1 31 b9 c9 28 b9   ....Z......1..(.
+    0010 - cb fa a0 7c d1 a3 51 e8-86 e8 88 ce b4 ed 40 c8   ...|..Q.......@.
+    0020 - 51 ff 23 43 a1 ab e7 f8-87 09 0e b4 b7 84 f0 76   Q.#C...........v
+    0030 - 51 f0 2f c5 b0 48 c6 33-0d e6 22 19 a8 2b 23 36   Q./..H.3.."..+#6
+    0040 - 20 3c e1 82 19 ea d7 0d-36 d9 02 62 0d 93 a1 5f    <......6..b..._
+    0050 - dd 0f 95 6c 5f 76 55 ee-90 98 a5 ee 91 68 d9 12   ...l_vU......h..
+    0060 - e9 57 50 7b 18 6e e7 7d-75 92 3b bc c2 4a 78 93   .WP{.n.}u.;..Jx.
+    0070 - 0b 4e 05 e7 7c eb 67 63-be f8 e5 c8 a3 3f 6c fc   .N..|.gc.....?l.
+    0080 - 8a ba 91 fb 81 69 e1 83-d6 67 51 99 ec b8 49 d8   .....i...gQ...I.
+    0090 - 27 e1 c4 20 26 c9 f2 5f-b0 b0 1f 81 09 44 eb ed   '.. &.._.....D..
+    00a0 - 58 20 c2 64 12 bd 62 a3-eb 3d 5f dd a1 90 c7 e9   X .d..b..=_.....
+    00b0 - ae d2 96 4d 6f e7 ff c1-e6 0e 56 23 84 65 df 86   ...Mo.....V#.e..
+    00c0 - ac 42 d9 8a 9f 61 6a 3b-f0 63 dd b5 d8 56 5a 7f   .B...aj;.c...VZ.
+    00d0 - 7f ba e2 09 51 ef d5 26-b9 a9 73 43 21 50 b8 3b   ....Q..&..sC!P.;
+    00e0 - ba b8 d2 51 03 a4 2b f7-71 e5 46 52 41 35 4c 2e   ...Q..+.q.FRA5L.
+    00f0 - c9 a1 57 9f 02                                    ..W..
+
+    Start Time: 1779473918
+    Timeout   : 7200 (sec)
+    Verify return code: 0 (ok)
+    Extended master secret: no
+    Max Early Data: 14336
+---
+read R BLOCK
+
+TLS Version:
+* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / X25519 / id-ecPublicKey
+
+Certificate Expiry Date:
+notBefore=May  7 15:51:36 2026 GMT
+notAfter=Jul 30 15:51:35 2026 GMT
+------------------------------------

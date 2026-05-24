@@ -1,0 +1,38 @@
+===Info Network===
+
+Interface Networks: (ip link)
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: eno1: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc fq_codel state DOWN mode DEFAULT group default qlen 1000
+    link/ether b0:5c:da:da:a5:49 brd ff:ff:ff:ff:ff:ff
+    altname enp7s0
+3: wlo1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DORMANT group default qlen 1000
+    link/ether 3c:58:c2:dd:74:a8 brd ff:ff:ff:ff:ff:ff
+    altname wlp0s20f3
+
+currently IP Adress: (ip addr or ip a)
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: eno1: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc fq_codel state DOWN group default qlen 1000
+    link/ether b0:5c:da:da:a5:49 brd ff:ff:ff:ff:ff:ff
+    altname enp7s0
+3: wlo1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether 3c:58:c2:dd:74:a8 brd ff:ff:ff:ff:ff:ff
+    altname wlp0s20f3
+    inet 192.168.193.79/24 brd 192.168.193.255 scope global dynamic noprefixroute wlo1
+       valid_lft 1949sec preferred_lft 1949sec
+    inet6 fe80::810b:d87a:b415:32f/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+
+Default Getway: (ip route | grep default)
+default via 192.168.193.92 dev wlo1 proto dhcp src 192.168.193.79 metric 20600 
+
+DNS servers: (grep -v "^#" /etc/resolv.conf)
+
+nameserver 127.0.0.53
+options edns0 trust-ad
+search .

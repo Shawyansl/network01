@@ -1,0 +1,65 @@
+
+
+۱:‌
+
+ssh-keygen -t rsa -b 2048 -f ~/.ssh/mykey -N ""
+
+Generating public/private rsa key pair.
+Your identification has been saved in /home/shayan/.ssh/mykey
+Your public key has been saved in /home/shayan/.ssh/mykey.pub
+The key fingerprint is:
+SHA256:W9Ke4pWM66u0SJhEaOb12nKwzz7Td9Nzb5YI8mvYsT8 shayan@salamati
+The key's randomart image is:
++---[RSA 2048]----+
+|                 |
+| .               |
+|.o..             |
+|+.. .    .       |
+| ... .  S o      |
+| . o=    O =     |
+|  o+.oo + @ = . .|
+|   .== + * B E oo|
+|    o+=o*.o.+.+oo|
++----[SHA256]-----+
+
+shayan@salamati:~/wd/DataEngineering/network/ShayanSalamati_network_02/t06$ ls -l ~/.ssh/mykey*
+-rw------- 1 shayan shayan 1823 May 23 19:49 /home/shayan/.ssh/mykey
+-rw-r--r-- 1 shayan shayan  397 May 23 19:49 /home/shayan/.ssh/mykey.pub
+
+مشاهده میشه که یک پرایوت کی و پابلیک کی ساخته شده
+
+
+۲:
+
+ echo "cat ~/.ssh/mykey.pub: " > pub_key.txt
+ cat ~/.ssh/mykey.pub >> pub_key.txt
+
+
+3:
+
+ در صورتی که سرویس SSH روی سیستم مقصد فعال نباشد، پس از نصب و فعال‌سازی با دستورات زیر می‌توان آن را آماده پذیرش اتصال کرد:
+
+> sudo apt update
+> sudo apt install openssh-server -y
+> sudo systemctl enable --now ssh
+
+    private key روی سیستم می‌ماند.
+    public key را می‌بریم روی سرور و داخل فایل ~/.ssh/authorized_keys میذاریم.
+    بعدش وقتی ssh user@server می‌زنیم، سرور با public key چک می‌کند که تو واقعاً private key مربوطه را داری؛ اگر داشتی، بدون پسورد راه می‌دهد.
+
+دستور استاندارد برای کپی public key روی سرور:
+
+    ssh-copy-id -i ~/.ssh/mykey.pub user@server
+
+    من ssh رو نتونستم فعال کنم
+
+4:
+
+Host myserver
+    HostName 192.168.1.10
+    User admin
+    IdentityFile ~/.ssh/mykey
+
+
+بعد از این، برای اتصال فقط می‌زنیم:
+    ssh myserver

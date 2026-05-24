@@ -1,0 +1,7 @@
+Check HTTP port 80
+Connection to localhost (127.0.0.1) 80 port [tcp/http] succeeded!
+Check SSH port 22
+nc: connect to localhost (127.0.0.1) port 22 (tcp) failed: Connection refused
+Check MySQL port 3306
+telnet: Unable to connect to remote host: Connection refused
+Trying 127.0.0.1...
